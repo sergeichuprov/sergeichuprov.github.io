@@ -15,7 +15,14 @@ Plain HTML and CSS, with no JavaScript, animations, external fonts, or build ste
 ## UTRGV branding
 
 - Official orange `#F05023`, gray `#646469`, and white, from the [UTRGV brand guide](https://www.utrgv.edu/umc/_files/documents/umc/utrgv-brand-identity-and-style-guide.pdf).
-- `assets/utrgv-logo.svg` is the unmodified university logo [used on UTRGV’s website](https://www.utrgv.edu/_files/images-2022/utrgv-logo.svg). Its proportions and original colors are preserved.
+- Use the university colors only. Do not add UTRGV logos or logo favicons without permission.
+
+## Seminar description and participation
+
+- CSCI 8101 is coordinated by Dr. Sergei Chuprov and Dr. Li Zhang.
+- The coordinator handoff and participation rules were reviewed against locally supplied seminar announcements. Enrolled students based in Edinburg attend in person; students based elsewhere may join via Zoom. Other students and faculty may attend in either format. Punctuality and occasional Wednesday substitutions are described in the announcements.
+- The purpose and goals are a brief editorial summary of the research talks, discussion, and student presentation activities described in those announcements. No grading penalties or absence allowances have been added.
+- The supplied room and Zoom URL are historical. The page leaves the Spring 2027 room unconfirmed and directs readers to the coordinators for current Zoom access. Update these only when current arrangements are confirmed.
 
 ## Local preview
 
