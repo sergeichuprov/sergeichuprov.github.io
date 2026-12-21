@@ -1,31 +1,22 @@
 # PhD Research Seminar
 
-Static seminar page for https://sergeichuprov.github.io/phdseminar/.
-GitHub Pages serves `index.html` directly. No build, package installation, or JavaScript is required.
+Published at https://sergeichuprov.github.io/phdseminar/.
 
-## Prototype content
+Plain HTML and CSS, with no JavaScript, animations, external fonts, or build step.
 
-All session dates, times, and topics are examples. Speakers and locations are unconfirmed.
-The university, department, and contact details come from the existing homepage.
+## Update seminar information
 
-## Update the page
+- Edit the information section in `index.html` for meeting time, start date, and location.
+- Edit the table rows for speaker names, talk titles, and optional brief descriptions. Unconfirmed information is labeled “To be announced”.
+- The initial table follows Mondays from January 25 through May 3, 2027, at 5:00–6:15 p.m. U.S. Central Time. Adjust the schedule as sessions are confirmed.
+- March 15 is marked as spring break based on the [UTRGV academic calendar](https://www.utrgv.edu/_files/docs-2022/academic-calendars/2026-2027-academic-calendar-ada-20261022.pdf). No sessions are proposed during finals week.
+- If dates change, update both visible text and the `<time datetime>` values. Central Time uses `-06:00` before March 14, 2027 and `-05:00` afterward.
 
-1. Edit the featured session in `index.html`: date, year, title, speaker, description, time, location, and the abstract link.
-2. Under `#schedule`, edit or copy a `<details class="seminar">` block for each session. Give it a unique `id`. For a featured talk, put a unique ID on its inner `.session-details` element and link to that ID (for example, `#abstract-jan-22`) so the abstract opens when followed.
-3. Update each `<time datetime="…">` value as well as its visible text. Use the correct U.S. Central offset: `-06:00` for CST or `-05:00` for CDT.
-4. Change the term label when needed. Abstracts are optional: replace the abstract paragraph with “Abstract to be announced” when details are pending.
-5. Once the schedule is real, remove the prototype notice and example labels, and remove `<meta name="robots" content="noindex">` to allow indexing.
+## UTRGV branding
 
-The about text is proposed copy for review; adjust it to match the seminar's final arrangements.
-The layout and colors are in `styles.css`. All styles are scoped to this folder.
+- Official orange `#F05023`, gray `#646469`, and white, from the [UTRGV brand guide](https://www.utrgv.edu/umc/_files/documents/umc/utrgv-brand-identity-and-style-guide.pdf).
+- `assets/utrgv-logo.svg` is the unmodified university logo [used on UTRGV’s website](https://www.utrgv.edu/_files/images-2022/utrgv-logo.svg). Its proportions and original colors are preserved.
 
 ## Local preview
 
-From the repository root:
-
-```sh
-python3 -m http.server 8000
-```
-
-Open http://localhost:8000/phdseminar/. Check both desktop and mobile widths.
-Each schedule row opens with a mouse click or with Enter/Space when focused.
+From the repository root, run `python3 -m http.server 8000` and open http://localhost:8000/phdseminar/.
